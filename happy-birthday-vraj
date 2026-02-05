@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday Vraj 🎉</title>
+
+    <style>
+        body {
+            background: linear-gradient(120deg, #667eea, #764ba2);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        .card {
+            background: rgba(0,0,0,0.25);
+            padding: 40px;
+            border-radius: 20px;
+            display: inline-block;
+            max-width: 650px;
+            margin-top: 120px;
+        }
+
+        h1 {
+            font-size: 42px;
+        }
+
+        p {
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            background: #ffcc00;
+            margin-top: 15px;
+        }
+
+        /* Balloon animation */
+        .balloon {
+            position: absolute;
+            bottom: -100px;
+            width: 40px;
+            height: 50px;
+            background: red;
+            border-radius: 50%;
+            animation: float 8s infinite;
+        }
+
+        @keyframes float {
+            from { transform: translateY(0); }
+            to { transform: translateY(-900px); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Balloons -->
+    <div class="balloon" style="left:10%; background:#ff4d4d;"></div>
+    <div class="balloon" style="left:30%; background:#4dff88; animation-delay:2s;"></div>
+    <div class="balloon" style="left:60%; background:#ffd24d; animation-delay:4s;"></div>
+    <div class="balloon" style="left:80%; background:#66a3ff; animation-delay:1s;"></div>
+
+    <div class="card">
+        <h1>Happy Birthday Vraj 🎂</h1>
+
+        <p id="typing"></p>
+
+        <button onclick="showMessage()">Click here Vraj 🎁</button>
+
+        <p id="surprise" style="display:none;">
+            You are not just my best friend — you are family.
+            Thank you for always supporting me, making me laugh,
+            and being my partner in nonsense.
+            <br><br>
+            Stay successful, stay happy, and stay the same funny person.
+            The world needs more people like you.
+            <br><br>
+            <b>CA Vraj Patel Niravbhai</b> — future legend 😄
+            <br><br>
+            — From Ishika 💙
+        </p>
+    </div>
+
+    <script>
+        const text = "Life gave me many friends, but it gave me a brother in you. And honestly… thanks for tolerating me all these years 😄";
+        let i = 0;
+
+        function typingEffect() {
+            if (i < text.length) {
+                document.getElementById("typing").innerHTML += text.charAt(i);
+                i++;
+                setTimeout(typingEffect, 40);
+            }
+        }
+
+        typingEffect();
+
+        function showMessage() {
+            document.getElementById("surprise").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
